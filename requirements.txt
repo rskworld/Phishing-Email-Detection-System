@@ -1,0 +1,35 @@
+# Phishing Email Detection System - Requirements
+# Project by RSK World
+# Founder: Molla Samser
+# Designer & Tester: Rima Khatun
+# Contact: help@rskworld.in | support@rskworld.in
+# Website: https://rskworld.in
+
+# Core ML and Data Science Libraries
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+
+# NLP Libraries
+nltk>=3.8
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# URL and Web Processing
+urllib3>=1.26.0
+requests>=2.28.0
+tldextract>=3.4.0
+
+# Visualization
+matplotlib>=3.6.0
+seaborn>=0.12.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.20.0
+notebook>=6.5.0
+
+# Utilities
+tqdm>=4.64.0
+python-dotenv>=0.21.0
+
